@@ -1,0 +1,496 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --a: #059669;
+  --b: #4ade80;
+}
+body {
+  max-width: 100%;
+  margin-top: 0;
+  margin-bottom: 0;
+  font-family: "Times New Roman", Times, serif;
+  list-style-type: none;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+button {
+  cursor: pointer;
+  border: 2px solid var(--a);
+  outline: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  background-color: white;
+  color: black;
+  font-size: 16px;
+}
+/*Header*/
+header {
+  background-image: url(../img/1.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  max-width: 100%;
+  height: 600px;
+  margin-bottom: 50px;
+}
+header .container h1 {
+  color: var(--a);
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  padding-top: 30px;
+}
+header .container h2 {
+  color: var(--b);
+  font-size: 2rem;
+  text-align: center;
+  font-weight: bold;
+  padding-top: 20px;
+}
+header .container p {
+  color: whitesmoke;
+  font-size: 1.5rem;
+  text-align: center;
+  font-weight: bold;
+  padding-top: 20px;
+}
+header .box {
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+}
+header .box .box-item {
+  display: flex;
+  width: 23%;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  transition: transform 0.36s ease;
+}
+header .box-item i {
+  font-size: 40px;
+  color: var(--b);
+}
+
+header .box-item span {
+  font-size: 18px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  margin-top: 10px;
+}
+header .box .box-item:hover {
+  transform: scale(1.1);
+}
+header .search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  gap: 15px;
+  background-color: rgba(255, 255, 255, 0.8);
+  width: 70%;
+  margin: 70px auto;
+  padding: 15px 30px;
+  border-radius: 20px;
+}
+header .search-box .search-content i {
+  font-size: 24px;
+  color: var(--b);
+}
+header .search-box .search-content input {
+  border: none;
+  outline: none;
+  font-size: 18px;
+  color: black;
+  background: transparent;
+}
+header .search-box .search-content {
+  display: flex;
+  align-items: center;
+  width: 50%;
+  border: 2px solid var(--b);
+  padding: 10px 20px;
+  border-radius: 20px;
+  box-shadow: #4ade80 0px 0px 10px;
+  gap: 10px;
+}
+header .search-box .search-select {
+  border-radius: 20px;
+  padding: 10px 20px;
+  border: 2px solid var(--b);
+  background-color: white;
+  color: black;
+  font-size: 18px;
+  text-align: center;
+}
+header .search-box .search-select:hover {
+  background-color: var(--b);
+  color: white;
+  border: 2px solid white;
+  transition: all 0.3s ease;
+}
+header .search-box .search-select option {
+  color: black;
+  background-color: rgb(255, 255, 255);
+}
+header .search-box .search-button {
+  background-color: var(--b);
+  color: white;
+  border: 2px solid var(--b);
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+header .search-box .search-button:hover {
+  background-color: white;
+  color: var(--b);
+  border: 2px solid var(--b);
+}
+/* main */
+/* thực vật nổi bật */
+main .content {
+  display: flex;
+  justify-content: center;
+}
+main .content h2 {
+  color: rgb(255, 255, 255);
+  font-size: 2rem;
+  text-align: center;
+  font-weight: bold;
+  margin: 0px auto;
+  padding: 15px 25px;
+  background: linear-gradient(to right, rgb(143, 241, 223), rgb(112, 240, 170));
+  display: inline-block;
+  border: 2px solid var(--b);
+  box-shadow: #4ade80 0px 0px 10px;
+  border-radius: 20px;
+}
+.main .list-item {
+  padding-top: 50px;
+}
+main .list-item .list-box img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* hoặc dùng contain nếu muốn toàn bộ ảnh hiển thị */
+  border-radius: 10px 10px 0 0; /* tuỳ chọn bo góc */
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); /* Mượt hơn */
+}
+.list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 70px;
+}
+.list-item .list-box {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.list-box .list_content {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+.list-box .list_content h3 {
+  color: var(--a);
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.scientific-name {
+  font-style: italic; /* In nghiêng cho tên khoa học */
+  margin-bottom: 10px;
+}
+.list-box .tip-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+.list-box .tip-content li {
+  background: linear-gradient(to right, rgb(186, 245, 219), rgb(130, 246, 252));
+  padding: 7px 13px;
+  border: 2px solid rgb(255, 255, 255);
+  border-radius: 10px;
+  color: black;
+}
+.list-box .list_content span {
+  color: black;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+.list-box .button-list {
+  border: 2px solid var(--b);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1); /* Mượt hơn */
+}
+.list-box:hover .button-list {
+  background-color: var(--b);
+  color: white;
+  border: 2px solid white;
+}
+.list-box:hover img {
+  transform: scale(1.05);
+}
+.xemthem {
+  display: block;
+  margin: 50px auto;
+  background-color: var(--b);
+  color: white;
+  border: 2px solid var(--b);
+  border-radius: 15px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.xemthem:hover {
+  background-color: white;
+  color: var(--b);
+  border: 2px solid var(--b);
+}
+/* danh mục thực vật */
+.meo-vat {
+  background-color: rgba(218, 248, 237, 0.8);
+  padding-top: 70px;
+  padding-bottom: 50px;
+  margin-top: 50px;
+  border-radius: 20px;
+}
+#list-item-content {
+  display: flex;
+  justify-content: space-around !important;
+}
+#list-item-content .list-box {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+.list-box {
+  position: relative;
+}
+.mini-box {
+  position: absolute;
+  top: 10px; /* cách mép trên 10px */
+  left: 10px; /* cách mép trái 10px */
+  z-index: 2; /* nổi lên trên ảnh */
+  background-color: turquoise;
+  padding: 5px 10px;
+  border-radius: 10px;
+  color: aliceblue;
+}
+#list-tv {
+  background-color: var(--b);
+}
+#list-tv:hover {
+  background-color: white;
+  color: var(--b);
+  border: 2px solid var(--b);
+}
+/* thực vật với sức khỏe con người */
+.thu-vi {
+  margin-top: 70px;
+}
+.list-health {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 70px auto;
+}
+.list-health .list-box {
+  width: 23%;
+  background: linear-gradient(to right, rgb(186, 245, 219), rgb(130, 246, 252));
+  padding: 15px 15px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+.list-health .list-box #box-icon {
+  font-size: 40px;
+  color: rgb(246, 111, 111);
+  display: block;
+  margin: 10px auto; /* căn giữa nếu dùng block */
+  text-align: center;
+}
+.list-box h2 {
+  color: var(--a);
+  font-size: 1.5rem;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.list-box .mini-content {
+  color: black;
+  font-size: 1rem;
+  font-style: italic;
+}
+.box-content {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+.item-content {
+  padding: 10px 10px;
+  background-color: rgb(255, 255, 255);
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 2px solid var(--b);
+  box-shadow: #4ade80 0px 0px 5px;
+  transition: transform 0.3s ease;
+}
+.item-content:hover {
+  transform: scale(1.1);
+}
+.mini-box-content {
+  color: black;
+  padding: 3px 12px;
+  background: linear-gradient(to right, rgb(186, 245, 219), rgb(130, 246, 252));
+  border-radius: 20px;
+  margin-bottom: 5px;
+  display: inline-block; /* Chiều rộng vừa khớp nội dung */
+}
+.item-content p {
+  color: black;
+  font-size: 1rem;
+  margin: 0;
+  font-style: italic;
+}
+#button-health {
+  background-color: var(--b);
+  color: white;
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+#button-health:hover {
+  background-color: white;
+  color: var(--b);
+  border: 2px solid var(--b);
+}
+/* lịch sử rừng u minh thượng */
+.history {
+  background: linear-gradient(to right, rgb(218, 244, 232), rgb(201, 241, 244));
+  padding-top: 50px;
+  padding-bottom: 50px;
+  border-radius: 10px;
+}
+.history-box {
+  background-color: rgba(255, 255, 255, 0.8);
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border: 2px solid var(--b);
+  transition: transform 0.5s ease;
+  font-size: 18px;
+}
+.history-box:hover {
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+.history-box .history-minibox {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.history-box .history-minibox p {
+  font-size: 1.2rem;
+  background: linear-gradient(to right, rgb(186, 245, 219), rgb(130, 246, 252));
+  margin: 0;
+  padding: 7px 13px;
+  border-radius: 20px;
+}
+.history-box .history-minibox h3 {
+  font-size: 1.3rem;
+  color: var(--a);
+  font-weight: bold;
+  margin: 0;
+}
+.history-box-content {
+  font-style: italic;
+  color: black;
+  font-size: 1.2rem;
+}
+.history-link {
+  margin-top: 20px;
+}
+.history-link a {
+  padding: 10px 20px;
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  background: linear-gradient(to right, rgb(186, 245, 219), rgb(130, 246, 252));
+  transition: color 0.3s ease;
+  border-radius: 20px;
+}
+.history-link a:hover {
+  color: white;
+  background-color: var(--b);
+  padding: 10px 20px;
+}
+/* Footer */
+footer {
+  margin-top: 70px;
+  padding: 50px 0;
+  background: linear-gradient(to right, var(--a), var(--b));
+}
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+}
+.footer-box-content h2 {
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.footer-box-content p {
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  text-align: center;
+  font-style: italic;
+}
+.box-link h2 {
+  color: black;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.box-link li a {
+  text-decoration: none;
+  color: rgb(253, 253, 253);
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+.box-link li a i {
+  margin-right: 10px;
+  color: rgb(0, 0, 0);
+  padding: 5px;
+}
